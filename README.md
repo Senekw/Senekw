@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/trees.svg" width="100%" alt="Trees swaying in the wind at dusk. Hi, I am Sean.">
+  <img src="assets/trees-code.svg" width="100%" alt="A terminal window running a text-character animation of trees swaying in the wind.">
 </p>
