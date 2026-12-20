@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="OraLENS, current project">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1730"/><stop offset="1" stop-color="#0a2a2a"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#fbbf24"/></linearGradient></defs>
+<style>.d{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.d{animation:none}}</style>
+<rect x="1" y="1" width="1198" height="248" rx="16" fill="url(#g)" stroke="#5eead4" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="1" y="24" width="5" height="202" rx="2.5" fill="url(#bar)"/>
+<text x="44" y="52" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#fbbf24" letter-spacing="2.5">CURRENT PROJECT</text>
+<circle class="d" cx="962" cy="47" r="5" fill="#5eead4"/>
+<text x="976" y="52" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9fb0cc">research in progress</text>
+<text x="42" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="800" fill="#ffffff" letter-spacing="-1">Ora<tspan fill="#5eead4">LENS</tspan></text>
+<text x="44" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#e6ecf7">A phone check for people who cannot easily reach or afford a dentist.</text>
+<text x="44" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#a9b7d1">The research question: can a model read a blurry, dark, badly angled photo of the mouth,</text>
+<text x="44" y="206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#a9b7d1">taken at home on a cheap phone, and still get reliable information from it?</text>
+<text x="44" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#7f8fb0">Private repository. A research project, not something the public can use.</text>
+</svg>
